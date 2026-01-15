@@ -1,0 +1,6 @@
+region_id,region_name,latitude,longitude,store_id,sales
+1,Downtown,-23.5505,-46.6333,101,15000
+1,Downtown,-23.5510,-46.6340,102,18000
+2,North Zone,-23.4800,-46.6200,201,12000
+3,South Zone,-23.6100,-46.7000,301,22000
+
